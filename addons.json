@@ -98,6 +98,10 @@
       "ref": "main"
     },
     {
+      "repository": "primez-x/plugin.audio.ytm4k",
+      "ref": "main"
+    },
+    {
       "repository": "primez-x/script.xbmc.unpausejumpback",
       "ref": "primez"
     },
