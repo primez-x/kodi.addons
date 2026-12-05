@@ -18,7 +18,8 @@ const DEFAULT_ALLOWED_REPOS = {
   "primez-x/plugin.video.smarttube": "main",
   "primez-x/plugin.audio.ytm4k": "main",
   "primez-x/script.xbmc.unpausejumpback": "primez",
-  "primez-x/script.service.playbackresumer": "primez"
+  "primez-x/script.service.playbackresumer": "primez",
+  "primez-x/script.skinvariables": "primez"
 };
 
 export default {

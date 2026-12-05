@@ -19,6 +19,7 @@ const defaultRepositories = {
   "primez-x/plugin.video.smarttube": "main",
   "primez-x/script.xbmc.unpausejumpback": "primez",
   "primez-x/script.service.playbackresumer": "primez",
+  "primez-x/script.skinvariables": "primez",
 };
 
 const { privateKey } = generateKeyPairSync("rsa", {
