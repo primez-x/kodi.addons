@@ -35,6 +35,7 @@ Keep automatic updates enabled for the installed add-ons.
 | [SmartTube](https://github.com/primez-x/plugin.video.smarttube) | YouTube playback without API keys, with SponsorBlock | `main` |
 | [Unpause Jumpback](https://github.com/primez-x/script.xbmc.unpausejumpback) | Jumps back after pause or fast-forward | `primez` |
 | [Playback Resumer](https://github.com/primez-x/script.service.playbackresumer) | Resume points and resume after restart | `primez` |
+| [Skin Variables](https://github.com/primez-x/script.skinvariables) | Arctic Fuse 3 menu and widget builder | `primez` |
 
 The manifest also pins these support packages:
 
@@ -42,7 +43,6 @@ The manifest also pins these support packages:
 - `resource.font.robotocjksc`: `v0.0.3`.
 - `script.module.infotagger`: `v0.0.8`.
 - `script.module.jurialmunkey`: `v0.2.35`.
-- `script.skinvariables`: `v2.2.2`.
 - `script.texturemaker`: the commit recorded in `addons.json`.
 
 ## Publish an add-on update
