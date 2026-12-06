@@ -39,11 +39,13 @@
     },
     {
       "repository": "jurialmunkey/script.module.infotagger",
-      "ref": "v0.0.8"
+      "ref": "d01d93c05075fe7bd57df6844401b11f230e7841",
+      "third_party": true
     },
     {
       "repository": "jurialmunkey/script.module.jurialmunkey",
-      "ref": "v0.2.35"
+      "ref": "b0628ab958051d9fad1151fbe47854e2d2e1fd79",
+      "third_party": true
     },
     {
       "repository": "primez-x/script.skinvariables",
@@ -51,11 +53,17 @@
     },
     {
       "repository": "jurialmunkey/script.texturemaker",
-      "ref": "a535b1c2924c121c0b1e1a3ea88685f027ec17fe"
+      "ref": "a535b1c2924c121c0b1e1a3ea88685f027ec17fe",
+      "third_party": true
     },
     {
       "repository": "primez-x/plugin.video.themoviedb.helper",
       "ref": "nexus"
+    },
+    {
+      "repository": "jurialmunkey/script.module.tmdbhelper.sync.trakt",
+      "ref": "fafa099df0cc4c394c7f831c204da9978c35d459",
+      "third_party": true
     },
     {
       "repository": "primez-x/skin.starlight",
