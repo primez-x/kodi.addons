@@ -420,7 +420,7 @@ def shipped_files(source_root: Path, exclude_patterns: list[str]) -> dict[str, s
 
 
 def warn_shared_service_drift(addon_root: Path, addon_id: str) -> None:
-    if addon_id not in ("service.upnext", "service.nexttrack"):
+    if addon_id != "service.nexttrack":
         return
     for master in sorted((ROOT / "tools" / "service_common").glob("*.py")):
         copy = addon_root / "resources" / "lib" / master.name

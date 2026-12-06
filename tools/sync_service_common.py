@@ -5,7 +5,7 @@ import argparse
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-ADDON_IDS = ("service.upnext", "service.nexttrack")
+ADDON_IDS = ("service.nexttrack",)
 
 
 def main():

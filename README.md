@@ -127,7 +127,7 @@ Keep generated output out of source commits.
 - `addons.json`: package sources, refs, and repository metadata.
 - `tools/build_repository.py`: source selection, checks, packaging, and static output.
 - `tools/publish_check.py`: master publish guard copied to each add-on's `.githooks/`.
-- `tools/service_common/`: master helper modules for Up Next and Next Track.
+- `tools/service_common/`: master helper modules for Next Track. Up Next uses the upstream helpers.
 - `tools/sync_service_common.py`: copy shared helpers or check for source differences.
 - `tests/`: repository builder tests.
 - `webhook/cloudflare-worker/`: source-push receiver and local request checks.

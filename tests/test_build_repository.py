@@ -180,7 +180,7 @@ class BuildRepositoryTests(unittest.TestCase):
         (addon / "resources" / "lib").mkdir(parents=True)
         with mock.patch.object(self.builder, "ROOT", Path(self.temp.name)), \
                 mock.patch("sys.stderr", new_callable=io.StringIO) as output:
-            self.builder.warn_shared_service_drift(addon, "service.upnext")
+            self.builder.warn_shared_service_drift(addon, "service.nexttrack")
             self.assertIn("utils.py", output.getvalue())
             (addon / "resources" / "lib" / "utils.py").write_text("changed\n")
             output.truncate(0)
@@ -190,8 +190,20 @@ class BuildRepositoryTests(unittest.TestCase):
             (addon / "resources" / "lib" / "utils.py").write_text("canonical\n")
             output.truncate(0)
             output.seek(0)
-            self.builder.warn_shared_service_drift(addon, "service.upnext")
+            self.builder.warn_shared_service_drift(addon, "service.nexttrack")
             self.builder.warn_shared_service_drift(addon, "plugin.video.example")
+            self.assertEqual(output.getvalue(), "")
+
+    def test_up_next_follows_upstream_helpers_instead_of_the_shared_master(self):
+        master = Path(self.temp.name) / "tools" / "service_common"
+        master.mkdir(parents=True)
+        (master / "utils.py").write_text("canonical\n")
+        addon = Path(self.temp.name) / "addon"
+        (addon / "resources" / "lib").mkdir(parents=True)
+        (addon / "resources" / "lib" / "utils.py").write_text("upstream\n")
+        with mock.patch.object(self.builder, "ROOT", Path(self.temp.name)), \
+                mock.patch("sys.stderr", new_callable=io.StringIO) as output:
+            self.builder.warn_shared_service_drift(addon, "service.upnext")
             self.assertEqual(output.getvalue(), "")
 
     def add(self, repository, sha, version, failing=False, head=True, **extra):
