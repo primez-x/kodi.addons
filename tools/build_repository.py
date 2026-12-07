@@ -607,14 +607,6 @@ def check_candidate(
         enforce_source_version_bump(
             addon_id, version, addon_config, published_versions, published_sources, source_sha,
         )
-    if addon_config.get("third_party"):
-        # A reviewed upstream release pinned at an exact commit: upstream does not follow the
-        # Primez news and one-step conventions, so only the version guard above applies.
-        ref = addon_config.get("ref", "")
-        if len(ref) != 40 or any(character not in "0123456789abcdef" for character in ref):
-            raise RuntimeError(f"{label}: third_party entries must pin a full lowercase commit SHA")
-        run_addon_tests(addon_root, source_publish_config(addon_root, addon_config), label)
-        return
     try:
         _addon_id, _version, news = publish_check.addon_info(
             (addon_root / "addon.xml").read_bytes(), label)

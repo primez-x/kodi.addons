@@ -431,31 +431,6 @@ class BuildRepositoryTests(unittest.TestCase):
         self.commit_messages[("o/a", "a2")] = "Adopt upstream\n\nVersion-Jump: adopt upstream 2.3.0\n"
         self.assertEqual(self.build(["o/a"], source=("o/a", "a2"))["o/a"]["sha"], "a2")
 
-    def test_third_party_pin_publishes_an_upstream_release_with_upstream_news(self):
-        old, new = "1" * 40, "2" * 40
-        self.add("j/module", old, "0.2.35")
-        self.publish_state("j/module", old)
-        self.add("j/module", new, "0.2.39", news="- Upstream change line without a version heading")
-        entries = self.build(["j/module"], configs={"j/module": {"ref": new, "third_party": True}})
-        self.assertEqual(entries["j/module"]["sha"], new)
-
-    def test_third_party_pin_still_requires_a_higher_version(self):
-        old, new = "1" * 40, "2" * 40
-        self.add("j/module", old, "0.2.35")
-        self.publish_state("j/module", old)
-        self.add("j/module", new, "0.2.30", news="- Upstream change line")
-        with mock.patch("sys.stdout", new_callable=io.StringIO):
-            entries = self.build(["j/module"], configs={"j/module": {"ref": new, "third_party": True}})
-        self.assertEqual(entries["j/module"]["sha"], old)
-
-    def test_third_party_flag_requires_an_exact_commit(self):
-        self.add("j/module", "a1", "0.2.35")
-        self.publish_state("j/module", "a1")
-        self.add("j/module", "a2", "0.2.39", news="- Upstream change line")
-        with self.assertRaisesRegex(RuntimeError, "third_party"):
-            self.build(["j/module"], source=("j/module", "a2"),
-                       configs={"j/module": {"ref": "main", "third_party": True}})
-
     def test_source_publish_rejects_a_component_count_change(self):
         self.add("o/a", "a1", "1.0.0")
         self.publish_state("o/a", "a1")
