@@ -27,7 +27,7 @@ Keep automatic updates enabled for the installed add-ons.
 | [TMDb Helper](https://github.com/primez-x/plugin.video.themoviedb.helper) | Metadata, browse pages, and player integration | `nexus` |
 | [Starlight](https://github.com/primez-x/skin.starlight) | Space themed Kodi skin with a Plex-first home | `main` |
 | [Starlight helper](https://github.com/primez-x/script.starlight) | Search, music queue and next-track services for Starlight | `main` |
-| [Starlight screensaver](https://github.com/primez-x/screensaver.starlight) | Deep field and quiet sky screensaver | `main` |
+| [Starlight screensaver](https://github.com/primez-x/screensaver.starlight) | Real-time black hole in the real sky; `armv7` holds the CoreELEC ARM build | `armv7` |
 | [Starlight visualiser](https://github.com/primez-x/visualization.starlight) | Radial music visualiser; `armv7` holds the CoreELEC ARM build | `armv7` |
 | [Up Next](https://github.com/primez-x/service.upnext) | Next-episode prompts | `master` |
 | [Next Track](https://github.com/primez-x/service.nexttrack) | Next-track prompts and queue control | `main` |

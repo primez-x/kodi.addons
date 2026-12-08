@@ -14,7 +14,7 @@ const defaultRepositories = {
   "primez-x/plugin.video.themoviedb.helper": "nexus",
   "primez-x/skin.starlight": "main",
   "primez-x/script.starlight": "main",
-  "primez-x/screensaver.starlight": "main",
+  "primez-x/screensaver.starlight": "armv7",
   "primez-x/visualization.starlight": "armv7",
   "primez-x/service.upnext": "master",
   "primez-x/service.nexttrack": "main",

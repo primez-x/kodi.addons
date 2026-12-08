@@ -79,11 +79,7 @@
     },
     {
       "repository": "primez-x/screensaver.starlight",
-      "ref": "main",
-      "exclude": [
-        "tools",
-        "tools/*"
-      ]
+      "ref": "armv7"
     },
     {
       "repository": "primez-x/visualization.starlight",
