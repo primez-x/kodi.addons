@@ -26,6 +26,46 @@
       "ref": "master"
     },
     {
+      "repository": "primez-x/resource.images.arctic.fuse.3",
+      "ref": "main"
+    },
+    {
+      "repository": "primez-x/skin.arctic.fuse.3",
+      "ref": "primez"
+    },
+    {
+      "repository": "jurialmunkey/resource.font.robotocjksc",
+      "ref": "v0.0.3"
+    },
+    {
+      "repository": "jurialmunkey/script.module.infotagger",
+      "ref": "d01d93c05075fe7bd57df6844401b11f230e7841",
+      "third_party": true
+    },
+    {
+      "repository": "jurialmunkey/script.module.jurialmunkey",
+      "ref": "b0628ab958051d9fad1151fbe47854e2d2e1fd79",
+      "third_party": true
+    },
+    {
+      "repository": "primez-x/script.skinvariables",
+      "ref": "primez"
+    },
+    {
+      "repository": "jurialmunkey/script.texturemaker",
+      "ref": "a535b1c2924c121c0b1e1a3ea88685f027ec17fe",
+      "third_party": true
+    },
+    {
+      "repository": "primez-x/plugin.video.themoviedb.helper",
+      "ref": "nexus"
+    },
+    {
+      "repository": "jurialmunkey/script.module.tmdbhelper.sync.trakt",
+      "ref": "fafa099df0cc4c394c7f831c204da9978c35d459",
+      "third_party": true
+    },
+    {
       "repository": "primez-x/skin.starlight",
       "ref": "main",
       "exclude": [

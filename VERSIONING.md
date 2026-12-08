@@ -69,12 +69,12 @@ When unsure between two levels, take the higher one.
 
 ## Forks of upstream add-ons
 
-- **Four-component forks** (`service.upnext`, e.g. `1.5.0.1`; also
-  `script.xbmc.unpausejumpback`, `script.service.playbackresumer`): the
+- **Four-component forks** (`plugin.video.themoviedb.helper`, e.g. `6.17.3.3`; also
+  `script.xbmc.unpausejumpback`, `script.service.playbackresumer`, `service.upnext`): the
   first three components are the upstream version the fork is based on; the
   fourth is the fork revision. Every fork release raises only the fourth. Merging
   a newer upstream sets the first three to upstream's and the fourth to `1`.
-- **Three-component forks with their own line** (PlexKodiConnect): apply the rules above
+- **Three-component forks with their own line** (PlexKodiConnect, Arctic Fuse 3): apply the rules above
   to the fork's own version. When merging upstream,
   raise minor (or major, if upstream's change is breaking), unless upstream's version
   is already higher, in which case adopt upstream's version.

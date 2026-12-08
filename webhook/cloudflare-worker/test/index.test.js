@@ -9,6 +9,9 @@ const sha = "a".repeat(40);
 const defaultRepositories = {
   "primez-x/plugin.video.plexkodiconnect": "python3-beta",
   "primez-x/plugin.audio.spotifykodiconnect": "master",
+  "primez-x/skin.arctic.fuse.3": "primez",
+  "primez-x/resource.images.arctic.fuse.3": "main",
+  "primez-x/plugin.video.themoviedb.helper": "nexus",
   "primez-x/skin.starlight": "main",
   "primez-x/script.starlight": "main",
   "primez-x/screensaver.starlight": "main",
@@ -17,6 +20,7 @@ const defaultRepositories = {
   "primez-x/service.nexttrack": "main",
   "primez-x/service.smartsubtitles": "main",
   "primez-x/plugin.video.smarttube": "main",
+  "primez-x/plugin.audio.ytm4k": "main",
   "primez-x/script.xbmc.unpausejumpback": "primez",
   "primez-x/script.service.playbackresumer": "primez",
   "primez-x/script.skinvariables": "primez",
