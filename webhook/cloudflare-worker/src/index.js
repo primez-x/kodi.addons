@@ -13,6 +13,7 @@ const DEFAULT_ALLOWED_REPOS = {
   "primez-x/screensaver.starlight": "armv7",
   "primez-x/visualization.starlight": "armv7",
   "primez-x/service.upnext": "master",
+  "primez-x/script.plexhelper": "main",
   "primez-x/service.nexttrack": "main",
   "primez-x/service.smartsubtitles": "main",
   "primez-x/plugin.video.smarttube": "main",

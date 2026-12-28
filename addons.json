@@ -90,6 +90,14 @@
       "ref": "master"
     },
     {
+      "repository": "primez-x/script.plexhelper",
+      "ref": "main",
+      "exclude": [
+        "server",
+        "server/*"
+      ]
+    },
+    {
       "repository": "primez-x/service.nexttrack",
       "ref": "main"
     },

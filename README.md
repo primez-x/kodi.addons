@@ -30,6 +30,7 @@ Keep automatic updates enabled for the installed add-ons.
 | [Starlight screensaver](https://github.com/primez-x/screensaver.starlight) | Real-time black hole in the real sky; `armv7` holds the CoreELEC ARM build | `armv7` |
 | [Starlight visualiser](https://github.com/primez-x/visualization.starlight) | Radial music visualiser; `armv7` holds the CoreELEC ARM build | `armv7` |
 | [Up Next](https://github.com/primez-x/service.upnext) | Next-episode prompts | `master` |
+| [Plex Helper](https://github.com/primez-x/script.plexhelper) | Watchlist progress for the skin; `server/` holds the Radarr and Sonarr service | `main` |
 | [Next Track](https://github.com/primez-x/service.nexttrack) | Next-track prompts and queue control | `main` |
 | [Smart Subtitles](https://github.com/primez-x/service.smartsubtitles) | Automatic subtitle selection | `main` |
 | [SmartTube](https://github.com/primez-x/plugin.video.smarttube) | YouTube playback without API keys, with SponsorBlock | `main` |
