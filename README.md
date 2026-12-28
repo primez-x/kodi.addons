@@ -6,7 +6,7 @@ Kodi installs and updates the add-ons through `repository.primez.addons`.
 ## Install in Kodi
 
 1. Enable **Unknown sources** in Kodi's system add-on settings.
-2. Download the [Primez repository ZIP](https://primez-x.github.io/kodi.addons/repository.primez.addons/repository.primez.addons-1.0.0.zip).
+2. Download the [Primez repository ZIP](https://primez-x.github.io/kodi.addons/repository.primez.addons/repository.primez.addons-1.0.1.zip).
 3. Select **Add-ons > Install from zip file** and choose the downloaded ZIP.
 4. Select **Install from repository > Primez Kodi Add-ons**.
 5. Install the required add-ons from their categories.

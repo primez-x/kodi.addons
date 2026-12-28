@@ -509,7 +509,9 @@ def build_repository_addon_xml(config: dict) -> ET.Element:
     repository = ET.SubElement(addon, "extension", {"point": "xbmc.addon.repository", "name": config["name"]})
     directory = ET.SubElement(repository, "dir")
     ET.SubElement(directory, "info", {"compressed": "false"}).text = base_url + "addons.xml"
-    ET.SubElement(directory, "checksum").text = base_url + "addons.xml.md5"
+    # GitHub Pages caches the two files separately. Without verify, Kodi can store the
+    # new checksum with the old index and then skip that update.
+    ET.SubElement(directory, "checksum", {"verify": "md5"}).text = base_url + "addons.xml.md5"
     ET.SubElement(directory, "datadir", {"zip": "true"}).text = base_url
     ET.SubElement(directory, "hashes").text = "false"
 
